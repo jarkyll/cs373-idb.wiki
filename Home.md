@@ -1,4 +1,4 @@
-# Welcome to the cs373-idb wiki of Group 8!
+# CS373-Group 8: Komixx
 
 ## Group members:
 * Haihan Yu
