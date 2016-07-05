@@ -1,14 +1,14 @@
 # Welcome to the cs373-idb wiki!
 
 ## Group members:
-Haihan Yu
+* Haihan Yu
 
-Pradeep Kumar
+* Pradeep Kumar
 
-Adan Briones
+* Adan Briones
 
-Allen Mcclure
+* Allen Mcclure
 
-Nabeel Virani
+* Nabeel Virani
 
-Chuqi Zhou
+* Chuqi Zhou
