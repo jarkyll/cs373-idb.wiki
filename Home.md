@@ -7,6 +7,8 @@
 
 * Pradeep Kumar
 
+  Hi my name is Pradeep. I'm studying computer science at UT right now, but I graduated with a degree in Neurobiology in 2013. I like thinking about thinking, brains, and odd or eccentric things so if those things could interest you as well come say hi.
+
 * Adan Briones
 
   I am a senior CS student at the University of Texas at Austin. When I am not on a computer I like to watch all the sports I can.
