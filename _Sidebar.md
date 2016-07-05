@@ -1,0 +1,1 @@
+[Models](https://github.com/jarkyll/cs373-idb/wiki/2.Design)
