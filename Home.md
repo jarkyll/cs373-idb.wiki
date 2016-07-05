@@ -6,13 +6,16 @@
 * Pradeep Kumar
 
 * Adan Briones
+
 I am a senior CS student at the University of Texas at Austin. When I am not on a computer I like to watch all the sports I can.
 
 * Allen Mcclure
+
 Hey! My name is AJ and I'm an undergraduate student studying Computer Science at the Universy of Texas at Austin. When I'm not busy writing programs I enjoy reading graphic novels, playing video games, and chilling with friends.
 
 * Nabeel Virani
 
 * Chuqi Zhou
+
 I am Chuqi Zhou. I am a CS student at UT Austin, originally from China.
 
