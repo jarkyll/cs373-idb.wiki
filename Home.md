@@ -17,6 +17,8 @@
 
 * Nabeel Virani
 
+  My name is Nabeel, a fourth year student in CS. I love web development and game development. I am a music buff, and in my spare time, I avidly search for new music.
+
 * Chuqi Zhou
 
   I am Chuqi Zhou. I am a CS student at UT Austin, originally from China.
