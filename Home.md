@@ -1,4 +1,4 @@
-# Welcome to the cs373-idb wiki!
+# Welcome to the cs373-idb wiki of Group 8!
 
 ## Group members:
 * Haihan Yu
