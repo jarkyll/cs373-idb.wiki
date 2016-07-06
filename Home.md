@@ -23,5 +23,5 @@
 
 * Chuqi Zhou
 
-  I am Chuqi Zhou. I am a CS student at UT Austin, originally from China.
+  I am Chuqi Zhou. I am a CS student at UT Austin, originally from China. I like to play basketball and hang out with friends during my free time. Let me know if you have the same hobbies.
 
