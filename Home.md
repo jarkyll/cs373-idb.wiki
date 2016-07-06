@@ -3,15 +3,15 @@
 ## Group members:
 * Haihan Yu
 
-  My name is Haihan, a fourth-year student in CS and EE at the University of Texas at Austin. As a CS major, I enjoy learning programming. Besides, learning different languages (both human and computer ones) is also my interest.
+  My name is Haihan, a fourth-year student in CS and EE at the University of Texas at Austin. As a CS major, I enjoy learning programming. Besides, learning different languages (both human and computer ones) is also my interest. I really enjoy online strategy games for the PC. 
 
 * Pradeep Kumar
 
-  Hi my name is Pradeep. I'm studying computer science at the University of Texas at Austin right now, but I graduated with a degree in Neurobiology in 2013. I like thinking about thinking, brains, and odd or eccentric things so if those things could interest you as well come say hi.
+  Hi my name is Pradeep. I'm studying computer science at the University of Texas at Austin right now, but I graduated with a degree in Neurobiology in 2013. I had taken some computer science classes at UT previously, but I felt like there were many gaps missing in my understanding of the subject. I took some online classes through MOOCs (Massively Open Online Courses) such as Udacity, Coursera, and edx, but I missed learning in a physical classroom environment. So I am back in Austin and I am enjoying myself. I like thinking about thinking, brains, and odd or eccentric things so if those things could interest you as well come say hi.
 
 * Adan Briones
 
-  I am a senior CS student at the University of Texas at Austin. When I am not on a computer I like to watch all the sports I can.
+  I am a senior CS student at the University of Texas at Austin. When I am not on a computer I like to watch all the sports I can. I am a huge Longhorns and Spurs fan. I think Kevin Durant going to Golden State is just economics and capitalism happening in the world of basketball. Baseball should only be enjoyed in person, watching it on TV is a waste of time. The Dallas Cowboys are not America's team. Kobe Bryant played one hell of a last game. I am glad Lebron won a championship for Cleveland, they really needed one. 
 
 * Allen Mcclure
 
