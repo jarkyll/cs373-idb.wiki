@@ -24,5 +24,4 @@
 
 * Chuqi Zhou
 
-  I am Chuqi Zhou. I am a CS student at the University of Texas at Austin, originally from China. I like to play basketball and hang out with friends during my free time. Let me know if you have the same hobbies.
-
+  I am Chuqi Zhou. I am a fourth-year student in CS at the University of Texas at Austin, originally from China. I like to play basketball and hang out with friends during my free time. Let me know if you have the same hobbies. I transferred to UT in Spring 2014, and I have been enjoying my time at UT although many CS courses are challenging and not allowing me to sleep.
