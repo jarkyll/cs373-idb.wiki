@@ -22,6 +22,6 @@
   My name is Nabeel, a fourth year student in CS at the University of Texas at Austin. I love web development and game development. I initially started as a EE major. After some hardware classes and software related classes, I ended up liking the software side and decided to pursue a CS major.I have participated in RAS for 3 years. In my time in RAS, I helped write algorithms that made robots traverse through the maze. I am a music buff, and in my spare time, I avidly search for new music.
 
 
-* Chuqi Zhou
+* Chuqi Zhou (Michael)
 
   I am Chuqi Zhou. I am a fourth-year student in CS at the University of Texas at Austin, originally from China. I like to play basketball and hang out with friends during my free time. Let me know if you have the same hobbies. I transferred to UT in Spring 2014, and I have been enjoying my time at UT although many CS courses are challenging and not allowing me to sleep.
